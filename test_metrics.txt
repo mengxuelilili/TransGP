@@ -1,0 +1,6 @@
+Test Accuracy: 0.7864
+Test AUC: 0.8490
+Test F1: 0.8462
+Test Precision: 0.8643
+Test Recall: 0.8288
+Test ECE: 0.0339

@@ -1,0 +1,2 @@
+Model,Threshold,AUC-ROC,AUC-PR,Accuracy,Precision,Recall,Specificity,F1-Score,Balanced Accuracy,True Positives,True Negatives,False Positives,False Negatives
+Enhanced Antigen-Antibody Model,0.550,0.7570,0.9243,0.9175,0.9282,0.9767,0.6176,0.9518,0.7972,168,21,13,4
